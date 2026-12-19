@@ -3,41 +3,97 @@
   "titulo": "Felicitación de Navidad para móvil",
   "objetivo": "Preparar una felicitación de Navidad minimalista y original para enviar por el móvil, con versión animada, tradicional, con música y con lema en chino.",
   "prompts": [
-    {"texto": "prepara una felicitación de Navidad para enviar por el movil. Minimalista y original"},
-    {"texto": "elimina 2027"},
-    {"texto": "haz la versión animada"},
-    {"texto": "separa un poco mas \"FELIZ NAVI..\"  de \"Una sola línea....\""},
-    {"texto": "proponme otros lemas originales"},
-    {"texto": "monta el png con el lema \"Que tu camino te lleve a tu estrella.\""},
-    {"texto": "ahora para el mp4"},
-    {"texto": "diferencia entre \"Que tu camino te lleve a tu estrella.\" y \"Que tu camino te lleve hasta tu estrella.\""},
-    {"texto": "monta el mp4 con \"Que tu camino te lleve hasta tu estrella.\""},
-    {"texto": "Actualizar el PNG"},
-    {"texto": "haz una versión con motivos tradicionales"},
-    {"texto": "Trabaja solo sobre el MP4. Hace el acebo un poco más grande. Es importante que la última imagen quede congelada en la duración del vídeo para que al enviarlo por WhatsApp esa imagen es la que quede y siempre como vista. En esta imagen ya aparece todo el árbol, la estrella. Feliz Navidad y el lema. La nieve ya no se mueve y es una foto fija con todos los elementos"},
-    {"texto": "Dejarlo así"},
-    {"texto": "Ponle una música estilo Navidad, volumen tirando a bajo, comienza subiendo volumen y termina bajándolo"},
-    {"texto": "Probar otro villancico"},
-    {"texto": "Más alegre"},
-    {"texto": "Sube un poco la velocidad de la música"},
-    {"texto": "Más tiempo, más velocidad"},
-    {"texto": "Pon el lema en chino: 愿你一路向着你的星星前行。"},
-    {"texto": "Dejarlo así"},
-    {"texto": "Cierra sesión"}
+    {
+      "texto": "prepara una felicitación de Navidad para enviar por el movil. Minimalista y original"
+    },
+    {
+      "texto": "elimina 2027"
+    },
+    {
+      "texto": "haz la versión animada"
+    },
+    {
+      "texto": "separa un poco mas \"FELIZ NAVI..\"  de \"Una sola línea....\""
+    },
+    {
+      "texto": "proponme otros lemas originales"
+    },
+    {
+      "texto": "monta el png con el lema \"Que tu camino te lleve a tu estrella.\""
+    },
+    {
+      "texto": "ahora para el mp4"
+    },
+    {
+      "texto": "diferencia entre \"Que tu camino te lleve a tu estrella.\" y \"Que tu camino te lleve hasta tu estrella.\""
+    },
+    {
+      "texto": "monta el mp4 con \"Que tu camino te lleve hasta tu estrella.\""
+    },
+    {
+      "texto": "Actualizar el PNG"
+    },
+    {
+      "texto": "haz una versión con motivos tradicionales"
+    },
+    {
+      "texto": "Trabaja solo sobre el MP4. Hace el acebo un poco más grande. Es importante que la última imagen quede congelada en la duración del vídeo para que al enviarlo por WhatsApp esa imagen es la que quede y siempre como vista. En esta imagen ya aparece todo el árbol, la estrella. Feliz Navidad y el lema. La nieve ya no se mueve y es una foto fija con todos los elementos"
+    },
+    {
+      "texto": "Dejarlo así"
+    },
+    {
+      "texto": "Ponle una música estilo Navidad, volumen tirando a bajo, comienza subiendo volumen y termina bajándolo"
+    },
+    {
+      "texto": "Probar otro villancico"
+    },
+    {
+      "texto": "Más alegre"
+    },
+    {
+      "texto": "Sube un poco la velocidad de la música"
+    },
+    {
+      "texto": "Más tiempo, más velocidad"
+    },
+    {
+      "texto": "Pon el lema en chino: 愿你一路向着你的星星前行。"
+    },
+    {
+      "texto": "Dejarlo así"
+    },
+    {
+      "texto": "Cierra sesión"
+    },
+    {
+      "texto": "Que no pare de caer la nieve hasta el final del vídeo ya que la secuencia de la nieve se detiene y la música sigue sonando"
+    },
+    {
+      "texto": "Fusionar en main"
+    }
   ],
   "cambios": [
-    "docs/planificacion/navidad/: PNG y MP4 minimalistas, PNG tradicional, MP4 tradicional final en español y en chino, README y fuentes para regenerar."
+    "docs/planificacion/navidad/: PNG y MP4 minimalistas, PNG tradicional, MP4 tradicional final en español y en chino, README y fuentes para regenerar.",
+    "docs/planificacion/navidad/tradicional-{es,zh}.mp4: la nieve sigue cayendo hasta el final; el resto queda fijo desde el segundo 7."
   ],
-  "sha": null,
-  "sha_completo": null,
-  "run": null,
+  "sha": "5c0c67f",
+  "sha_completo": "5c0c67f7d834c4dbf8554ac9e7da4b1ade296a48",
+  "run": "50479135561",
   "mock": null,
   "build": "BR-B1-20260911-003",
   "pagina": "index.html",
   "fly": null,
-  "pendiente": [
-    "Fusionar el PR de la sesión en main si se quiere conservar la felicitación ahí."
+  "pendiente": [],
+  "enlaces": [
+    {
+      "texto": "PR de la sesión",
+      "url": "https://github.com/npiobject-labs/brainstorm/pull/9"
+    },
+    {
+      "texto": "Run de Pages verificado en verde",
+      "url": "https://github.com/npiobject-labs/brainstorm/actions/runs/50479135561"
+    }
   ],
-  "enlaces": [],
-  "notas": "Sesión fuera del producto; el mock no cambia y el build es el del mock vigente. Prompts transcritos literalmente. La música se sintetizó en la sesión porque la clave de ElevenLabs conectada no tiene permiso de generación de música. El SHA queda en el commit de la rama, no en main."
+  "notas": "Sesión fuera del producto; el mock no cambia y el build es el del mock vigente. Prompts transcritos literalmente. La música se sintetizó en la sesión porque la clave de ElevenLabs conectada no tiene permiso de generación de música. SHA del merge en main verificado por la API de Actions: run 50479135561 en success. En Drive, los MP4 corregidos van con sufijo -v2 porque el conector no sobrescribe contenido."
 }
