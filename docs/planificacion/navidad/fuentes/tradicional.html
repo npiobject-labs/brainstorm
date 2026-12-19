@@ -1,0 +1,55 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;width:1080px;height:1920px;background:radial-gradient(ellipse at 50% 35%,#16362a 0%,#0c1f17 60%,#08150f 100%);overflow:hidden}
+.c{position:relative;z-index:1;width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center}
+svg{display:block;overflow:visible}
+h1{font:400 76px/1 'Liberation Serif';letter-spacing:.3em;color:#efe3c4;margin:130px 0 0 .3em;text-transform:uppercase;opacity:0;animation:up 1s ease-out 4.6s forwards}
+.holly{margin-top:44px;opacity:0;animation:up .8s ease-out 5.1s forwards}
+p{font:italic 400 42px/1.5 'Liberation Serif';color:#c9b98f;margin:40px 0 0;text-align:center;opacity:0;animation:up 1s ease-out 5.5s forwards}
+#l{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 3.2s cubic-bezier(.45,0,.25,1) .3s forwards}
+.b{transform-box:fill-box;transform-origin:50% 0;transform:scale(0);animation:pop .5s cubic-bezier(.3,1.7,.5,1) forwards}
+#s{transform-box:fill-box;transform-origin:center;transform:scale(0) rotate(-90deg);animation:star .8s cubic-bezier(.3,1.5,.5,1) 4.3s forwards}
+#h{transform-box:fill-box;transform-origin:center;opacity:0;animation:glow 1.2s ease-out 4.4s forwards,pulse 2s ease-in-out 5.6s infinite alternate}
+.f{position:absolute;top:-20px;border-radius:50%;background:#fff;animation:fall linear infinite}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes pop{to{transform:scale(1)}}
+@keyframes star{to{transform:scale(1) rotate(0)}}
+@keyframes glow{to{opacity:1}}
+@keyframes pulse{from{transform:scale(1)}to{transform:scale(1.2)}}
+@keyframes up{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+@keyframes fall{to{transform:translate(var(--dx),1960px)}}
+</style></head><body>
+<div id="snow"></div>
+<div class="c">
+<svg width="520" height="760" viewBox="0 -40 520 760">
+  <defs>
+    <radialGradient id="g"><stop offset="0" stop-color="#ffd98a" stop-opacity=".6"/><stop offset="1" stop-color="#ffd98a" stop-opacity="0"/></radialGradient>
+    <radialGradient id="rojo" cx=".35" cy=".35"><stop offset="0" stop-color="#ef6a5a"/><stop offset="1" stop-color="#a3201c"/></radialGradient>
+    <radialGradient id="oro" cx=".35" cy=".35"><stop offset="0" stop-color="#ffe7a8"/><stop offset="1" stop-color="#c08a2e"/></radialGradient>
+  </defs>
+  <circle id="h" cx="260" cy="60" r="85" fill="url(#g)"/>
+  <polyline id="l" pathLength="1" fill="none" stroke="#efe3c4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"
+   points="260,680 260,590 100,590 420,590 140,450 380,450 180,320 340,320 215,200 300,200 260,120"/>
+  <g id="bolas"></g>
+  <polygon id="s" fill="#f4c96b" points="260,32 267.05,50.29 286.63,51.35 271.41,63.71 276.46,82.65 260,72 243.54,82.65 248.59,63.71 233.37,51.35 252.95,50.29"/>
+</svg>
+<h1>Feliz Navidad</h1>
+<svg class="holly" width="220" height="88" viewBox="0 0 140 56">
+  <path d="M70 30 C55 10 30 4 8 14 C18 18 16 26 24 28 C20 34 26 40 34 38 C38 46 48 44 52 38 C58 42 66 38 70 30Z" fill="#3f8a5a"/>
+  <path d="M70 30 C85 10 110 4 132 14 C122 18 124 26 116 28 C120 34 114 40 106 38 C102 46 92 44 88 38 C82 42 74 38 70 30Z" fill="#2f7048"/>
+  <circle cx="62" cy="34" r="8" fill="url(#rojo)"/><circle cx="78" cy="34" r="8" fill="url(#rojo)"/><circle cx="70" cy="22" r="8" fill="url(#rojo)"/>
+</svg>
+<p>Que tu camino<br>te lleve hasta tu estrella.</p>
+</div>
+<script>
+const v=[[215,200],[300,200],[180,320],[340,320],[140,450],[380,450],[100,590],[420,590]];
+const ns='http://www.w3.org/2000/svg',g=document.getElementById('bolas');
+v.forEach(([x,y],i)=>{const r=i<2?11:i<4?13:i<6?15:17,c=document.createElementNS(ns,'g');c.setAttribute('class','b');
+ c.style.animationDelay=(3.5+i*.1)+'s';
+ c.innerHTML=`<rect x="${x-4}" y="${y+1}" width="8" height="6" rx="1" fill="#d9b46a"/><circle cx="${x}" cy="${y+7+r}" r="${r}" fill="url(#${(i%4==0||i%4==3)?'rojo':'oro'})"/><circle cx="${x-r*.35}" cy="${y+7+r*.65}" r="${r*.22}" fill="#fff" opacity=".55"/>`;
+ g.appendChild(c)});
+let s=7;const rnd=()=>(s=(s*16807)%2147483647)/2147483647,sn=document.getElementById('snow');
+for(let i=0;i<70;i++){const d=document.createElement('div'),z=2+rnd()*6,t=9+rnd()*9;d.className='f';
+ Object.assign(d.style,{left:rnd()*1080+'px',width:z+'px',height:z+'px',opacity:.25+rnd()*.55,animationDuration:t+'s',animationDelay:-rnd()*t+'s'});
+ d.style.setProperty('--dx',(rnd()*120-60)+'px');sn.appendChild(d)}
+</script>
+</body></html>

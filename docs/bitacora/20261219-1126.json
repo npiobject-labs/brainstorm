@@ -1,0 +1,43 @@
+{
+  "fecha": "2026-12-19T11:26:00+01:00",
+  "titulo": "Felicitación de Navidad para móvil",
+  "objetivo": "Preparar una felicitación de Navidad minimalista y original para enviar por el móvil, con versión animada, tradicional, con música y con lema en chino.",
+  "prompts": [
+    {"texto": "prepara una felicitación de Navidad para enviar por el movil. Minimalista y original"},
+    {"texto": "elimina 2027"},
+    {"texto": "haz la versión animada"},
+    {"texto": "separa un poco mas \"FELIZ NAVI..\"  de \"Una sola línea....\""},
+    {"texto": "proponme otros lemas originales"},
+    {"texto": "monta el png con el lema \"Que tu camino te lleve a tu estrella.\""},
+    {"texto": "ahora para el mp4"},
+    {"texto": "diferencia entre \"Que tu camino te lleve a tu estrella.\" y \"Que tu camino te lleve hasta tu estrella.\""},
+    {"texto": "monta el mp4 con \"Que tu camino te lleve hasta tu estrella.\""},
+    {"texto": "Actualizar el PNG"},
+    {"texto": "haz una versión con motivos tradicionales"},
+    {"texto": "Trabaja solo sobre el MP4. Hace el acebo un poco más grande. Es importante que la última imagen quede congelada en la duración del vídeo para que al enviarlo por WhatsApp esa imagen es la que quede y siempre como vista. En esta imagen ya aparece todo el árbol, la estrella. Feliz Navidad y el lema. La nieve ya no se mueve y es una foto fija con todos los elementos"},
+    {"texto": "Dejarlo así"},
+    {"texto": "Ponle una música estilo Navidad, volumen tirando a bajo, comienza subiendo volumen y termina bajándolo"},
+    {"texto": "Probar otro villancico"},
+    {"texto": "Más alegre"},
+    {"texto": "Sube un poco la velocidad de la música"},
+    {"texto": "Más tiempo, más velocidad"},
+    {"texto": "Pon el lema en chino: 愿你一路向着你的星星前行。"},
+    {"texto": "Dejarlo así"},
+    {"texto": "Cierra sesión"}
+  ],
+  "cambios": [
+    "docs/planificacion/navidad/: PNG y MP4 minimalistas, PNG tradicional, MP4 tradicional final en español y en chino, README y fuentes para regenerar."
+  ],
+  "sha": null,
+  "sha_completo": null,
+  "run": null,
+  "mock": null,
+  "build": "BR-B1-20260911-003",
+  "pagina": "index.html",
+  "fly": null,
+  "pendiente": [
+    "Fusionar el PR de la sesión en main si se quiere conservar la felicitación ahí."
+  ],
+  "enlaces": [],
+  "notas": "Sesión fuera del producto; el mock no cambia y el build es el del mock vigente. Prompts transcritos literalmente. La música se sintetizó en la sesión porque la clave de ElevenLabs conectada no tiene permiso de generación de música. El SHA queda en el commit de la rama, no en main."
+}
